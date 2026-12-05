@@ -4,11 +4,11 @@
 
   <groupId>com.github.marschall</groupId>
   <artifactId>hibernate-merge-demo</artifactId>
-  <version>3.2.2-SNAPSHOT</version>
-  <inceptionYear>2017</inceptionYear>
+  <version>1.0.0-SNAPSHOT</version>
+  <inceptionYear>2026</inceptionYear>
   <url>https://github.com/marschall/hibernate-merge-demo</url>
   <name>Hibernate Merge Demo</name>
-  <description>Special purpose implementation of a Hibernate sequence generator</description>
+  <description>Demo code on how to use merge statements with Hibernate</description>
 
   <developers>
     <developer>
